@@ -1,13 +1,12 @@
 # 📘 Wiki de DocuCode-AI
 
-**DocuCode-AI** es una herramienta automatizada basada en inteligencia artificial diseñada específicamente para facilitar la revisión, evaluación y documentación del código fuente en entornos académicos.  
-Está enfocada en el lenguaje **PHP**, con soporte avanzado para análisis de calidad, detección de código duplicado, generación automática de comentarios y diagramas UML.
+**DocuCode-AI** es una herramienta automatizada basada en inteligencia artificial diseñada específicamente para facilitar la generación de diagramas UML de proyectos.
+Está enfocada en el lenguaje **PHP y Python**, con soporte avanzado para análisis de calidad de código, detección de código duplicado, generación automática de comentarios y diagramas UML.
 
 ---
 
 ## 👥 Integrantes
 
-- José Luis Jarro Cachi - *2020067148*  
 - Farley Rodrigo Eduardo Viveros Blanco - *2020066896*  
 - Ronal Daniel Lupaca Mamani - *202006146*  
 
@@ -17,16 +16,14 @@ Está enfocada en el lenguaje **PHP**, con soporte avanzado para análisis de ca
 
 ### 🎯 Propósito
 
-**DocuCode-AI** busca optimizar el proceso de evaluación de proyectos de programación mediante el uso de inteligencia artificial, permitiendo a los docentes analizar grandes volúmenes de código de forma rápida y precisa, y brindando retroalimentación inmediata a los estudiantes.
+**DocuCode-AI** busca optimizar el proceso de evaluación de proyectos de programación mediante el uso de inteligencia artificial, permitiendo a los docentes analizar código de forma rápida y precisa, y brindando retroalimentación inmediata a los estudiantes.
 
 ### 🔍 Alcance
 
 La herramienta está dirigida principalmente a docentes universitarios que imparten cursos de programación. Sus principales funcionalidades incluyen:
-
-- Generación automática de comentarios explicativos sobre errores y buenas prácticas.
-- Creación de diagramas UML (clases, secuencia).
-- Evaluación de la calidad del código.
-- Detección de código duplicado o mal estructurado.
+- Creación de diagramas UML (diagrama de clases, de secuencia, de actividad, de casos de uso, de componentes, de paquetes).
+- Evaluación de la calidad del código (Buenas practicas).
+- Detección de código duplicado.
 
 ### 📚 Definiciones, Siglas y Abreviaturas
 
@@ -34,15 +31,7 @@ La herramienta está dirigida principalmente a docentes universitarios que impar
 |-------|------------|
 | IA    | Inteligencia Artificial |
 | UML   | Unified Modeling Language (Lenguaje Unificado de Modelado) |
-| AST   | Abstract Syntax Tree (Árbol Sintáctico Abstracto) |
-| PMD   | Herramienta de análisis estático para PHP |
 | PHP   | Hypertext Preprocessor (lenguaje de programación) |
-
-### 📚 Referencias
-
-- Documentos académicos sobre análisis de código.
-- Estándares **PSR** (*PHP Standards Recommendations*).
-- Guías de buenas prácticas en desarrollo de software.
 
 ### 👁️ Visión General
 
@@ -54,19 +43,23 @@ La herramienta está dirigida principalmente a docentes universitarios que impar
 
 ### 🧩 Oportunidad de negocio
 
-Muchos docentes dedican horas a revisar manualmente proyectos de programación. **DocuCode-AI** resuelve este problema ofreciendo una solución accesible, escalable y precisa que mejora la experiencia tanto para docentes como para estudiantes.
+Muchos docentes e incluso estudiantes dedican horas en crear los diagramas UML o revisar manualmente proyectos de programación. **DocuCode-AI** resuelve este problema ofreciendo una solución accesible, escalable y precisa que mejora la experiencia tanto para docentes como para estudiantes.
 
 ### ⚠️ Definición del problema
 
 - La revisión manual de código consume mucho tiempo.
 - Falta de documentación clara en proyectos estudiantiles.
-- Poca disponibilidad de herramientas automatizadas para este propósito.
+- Perdida de tiempo al momento de crear diagramas UML.
 
 ---
 
 ## 3️⃣ Descripción de los Interesados y Usuarios
 
-![Interesados](https://github.com/user-attachments/assets/43d37288-10e2-478a-bbd2-e68090030264)
+| **ROL**      | **NECESIDADES** |
+|--------------|-----------------|
+| **Docentes** | Requieren una herramienta que les permita generar diagramas UML para evaluar código de manera rápida y precisa y métricas de calidad. |
+| **Estudiantes** | Buscan generar diagramas UML mas rápido, comprender sus errores, aprender buenas prácticas.|
+
 
 ### 🌐 Entorno del usuario
 
@@ -82,42 +75,31 @@ Plataforma web accesible desde cualquier dispositivo con conexión a Internet. D
 
 - **OpenAI API** para generar comentarios inteligentes.
 - **PlantUML** para diagramas UML.
-- **PMD/PHPMD** para análisis de calidad.
 
-Su objetivo es agilizar el proceso de revisión y enseñanza de programación.
+Su objetivo es agilizar el proceso de creación de diagramas UML, revisión de codigo.
 
-### ✨ Resumen de capacidades
-
-- Análisis de código con técnicas de IA.
-- Generación automática de comentarios y sugerencias.
-- Creación de diagramas UML (clases, secuencia).
-- Evaluación de calidad: detección de código duplicado, complejidad ciclomática, estilo y legibilidad.
 
 ### ⚙️ Suposiciones y dependencias
 
 #### Lenguaje soportado:
 
 - PHP
+- Python
 
 #### Herramientas usadas:
 
-- **PMD/PHPMD**: Análisis de código.
 - **API de OpenAI (GPT-4 Turbo)**: Generación de comentarios.
 - **PlantUML + Graphviz**: Diagramas UML.
 
 #### Infraestructura requerida:
 
 - Conexión estable a Internet.
-- Servidor en la nube (**DigitalOcean**).
+- Servidor en la nube (**Elastika**).
 - Navegador compatible (**Chrome**, **Firefox**, **Edge**).
-
-### 💰 Costos estimados
-
-![Costos](https://github.com/user-attachments/assets/95b199d7-c98a-492d-b348-f76d6ccd8eb2)
 
 ### 🔐 Licenciamiento e instalación
 
-- **Servidor**: Ubuntu en Droplet de DigitalOcean.
+- **Servidor**: Debian 11 en un servidor de Elastika.
 - **OpenAI API Key**: Necesaria para acceso a GPT-4.
 - **PlantUML**: Usado bajo licencia gratuita.
 
@@ -125,7 +107,13 @@ Su objetivo es agilizar el proceso de revisión y enseñanza de programación.
 
 ## 5️⃣ Características del Producto
 
-![Características](https://github.com/user-attachments/assets/ac9577f3-f09a-415a-b3ab-11c1ff882af1)
+| **FUNCIONALIDAD**         | **DESCRIPCIÓN** |
+|---------------------------|-----------------|
+| Comentarios automáticos   | Explican errores y buenas prácticas usando IA. |
+| Diagramas UML             | Generados automáticamente con PlantUML. |
+| Evaluación de calidad     | Detecta buenas practicas, código duplicado. |
+| Soporte multi-lenguaje    | PHP y python |
+
 
 ---
 
@@ -137,30 +125,13 @@ Su objetivo es agilizar el proceso de revisión y enseñanza de programación.
 
 ---
 
-## 7️⃣ Rangos de Calidad
+## 7️⃣ Próximas Mejoras
 
-![Rangos de Calidad](https://github.com/user-attachments/assets/ba573af0-16b3-4042-863d-6c802c396cb6)
-
----
-
-## 8️⃣ Precedencia y prioridad
-
-1. Desarrollo del motor de análisis de código.
-2. Optimización de generación de comentarios y diagramas.
-3. Implementación de seguridad y privacidad.
-4. Pruebas de usabilidad y ajustes finales.
+- Agregar mas lenguajes al sistema (java, javascript, c#)
+- Agregar mas diagramas UML
 
 ---
-
-## 9️⃣ Otros requisitos del producto
-
-- **Seguridad**: Protección de datos personales y código subido por usuarios.
-- **Cumplimiento normativo**: Seguir buenas prácticas de desarrollo y documentación.
-- **Interfaz accesible**: Compatible con dispositivos móviles y navegadores modernos.
-
----
-
-## 🔟 Conclusiones
+## 8️⃣ Conclusiones
 
 **DocuCode-AI** representa una solución innovadora para el ámbito académico, especialmente en la enseñanza de la programación.  
 Mediante el uso de inteligencia artificial y herramientas de análisis estático, logra reducir significativamente el tiempo de revisión de proyectos y mejora la calidad de la retroalimentación entregada a los estudiantes.  
@@ -172,10 +143,8 @@ Además, al estar desarrollado exclusivamente en **PHP**, con apoyo de **OpenAI 
 ## 📚 Recursos y Referencias
 
 - [OpenAI API Documentation](https://platform.openai.com/docs/)
-- [PHPMD (PHP Mess Detector)](https://phpmd.org/)
 - [PlantUML Documentation](https://plantuml.com/)
-- [DigitalOcean Droplets](https://www.digitalocean.com/products/droplets)
-- [PSR Standards for PHP](https://www.php-fig.org/psr/)
+
 
 ---
 
